@@ -1,0 +1,23 @@
+.btn-vert {
+    background-color: #82b864 !important;
+    border-color: #82b864 !important;
+    color: white !important;
+}
+
+.btn-vert:hover {
+    background-color: #6da254 !important;
+    border-color: #6da254 !important;
+    color: white !important;
+}
+
+/* Optionnel : transformer tous les btn-warning en vert */
+.btn-warning {
+    background-color: #82b864 !important;
+    border-color: #82b864 !important;
+    color: white !important;
+}
+
+.btn-warning:hover {
+    background-color: #6da254 !important;
+    border-color: #6da254 !important;
+}
