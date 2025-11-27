@@ -77,6 +77,62 @@ case '/trajets/supprimer':
 
     /* FIN DES AJOUTS */
 
+    /* ----------- ADMIN ------------ */
+
+case '/admin':
+case '/admin/dashboard':
+    $controller = new \App\Controller\AdminController();
+    echo $controller->dashboard();
+    break;
+
+case '/admin/users':
+    $controller = new \App\Controller\AdminController();
+    echo $controller->listUsers();
+    break;
+
+case '/admin/agences':
+    $controller = new \App\Controller\AdminController();
+    echo $controller->listAgences();
+    break;
+
+case '/admin/agences/nouveau':
+    $controller = new \App\Controller\AdminController();
+    echo $controller->showCreateAgenceForm();
+    break;
+
+case '/admin/agences/creer':
+    $controller = new \App\Controller\AdminController();
+    $controller->createAgence();
+    break;
+
+case '/admin/agences/modifier':
+    $controller = new \App\Controller\AdminController();
+    echo $controller->showEditAgenceForm();
+    break;
+
+case '/admin/agences/update':
+    $controller = new \App\Controller\AdminController();
+    $controller->updateAgence();
+    break;
+
+case '/admin/agences/supprimer':
+    $controller = new \App\Controller\AdminController();
+    $controller->deleteAgence();
+    break;
+
+case '/admin/trajets':
+    $controller = new \App\Controller\AdminController();
+    echo $controller->listTrajets();
+    break;
+
+case '/admin/trajets/supprimer':
+    $controller = new \App\Controller\AdminController();
+    $controller->deleteTrajet();
+    break;
+
+/* ----------- FIN ADMIN ------------ */
+
+
     default:
         http_response_code(404);
         echo "Page non trouvée (404)";
